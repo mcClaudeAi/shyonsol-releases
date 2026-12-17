@@ -1,23 +1,5 @@
-2026-12-16T21:10:28Z
+2026-12-17T05:58:18Z
+[0;93m2026-12-17 05:57:33.619512735 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Downloading data from 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx' to file '/home/runner/.u2net/isnet-general-use.onnx'.
-  0%|                                               | 0.00/179M [00:00<?, ?B/s] 10%|████                                   | 18.8M/179M [00:00<00:00, 188MB/s] 22%|████████▌                              | 39.0M/179M [00:00<00:00, 196MB/s] 33%|████████████▉                          | 59.1M/179M [00:00<00:00, 199MB/s] 44%|█████████████████▎                     | 79.4M/179M [00:00<00:00, 200MB/s] 56%|█████████████████████▊                 | 99.8M/179M [00:00<00:00, 201MB/s] 67%|██████████████████████████▉             | 120M/179M [00:00<00:00, 202MB/s] 79%|███████████████████████████████▍        | 140M/179M [00:00<00:00, 202MB/s] 90%|███████████████████████████████████▉    | 161M/179M [00:00<00:00, 202MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.26TB/s]
-Traceback (most recent call last):
-  File "/home/runner/work/shyonsol-releases/shyonsol-releases/checks/shadow_cut.py", line 141, in <module>
-    (sample if sys.argv[1:] == ['sample'] else live)()
-  File "/home/runner/work/shyonsol-releases/shyonsol-releases/checks/shadow_cut.py", line 126, in live
-    raw = curl([base + '?a=todo&k=' + k])
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/shyonsol-releases/shyonsol-releases/checks/shadow_cut.py", line 119, in curl
-    return subprocess.run(['curl', '-s', '-L', '--max-redirs', '5', '-c', '/tmp/cj', '-b', '/tmp/cj', '-A', UA['User-Agent']] + args, capture_output=True, timeout=120).stdout
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 550, in run
-    stdout, stderr = process.communicate(input, timeout=timeout)
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 1209, in communicate
-    stdout, stderr = self._communicate(input, endtime, timeout)
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 2116, in _communicate
-    self._check_timeout(endtime, orig_timeout, stdout, stderr)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 1253, in _check_timeout
-    raise TimeoutExpired(
-subprocess.TimeoutExpired: Command '['curl', '-s', '-L', '--max-redirs', '5', '-c', '/tmp/cj', '-b', '/tmp/cj', '-A', 'Mozilla/5.0 (shyonsol shadow cut)', 'https://shyonsol.io/api/shadowcut.php?a=todo&k=28c44330ce29b4e3804bf5e43c48eb0e530fe79e90d9d8c47389550c16c5e1ce']' timed out after 120 seconds
+  0%|                                               | 0.00/179M [00:00<?, ?B/s]  2%|▉                                     | 4.30M/179M [00:00<00:04, 43.0MB/s]  8%|███                                   | 14.3M/179M [00:00<00:02, 76.4MB/s] 13%|█████▏                                | 24.1M/179M [00:00<00:01, 86.4MB/s] 19%|███████▎                              | 34.2M/179M [00:00<00:01, 92.0MB/s] 25%|█████████▍                            | 44.3M/179M [00:00<00:01, 95.4MB/s] 30%|███████████▌                          | 54.3M/179M [00:00<00:01, 96.8MB/s] 36%|█████████████▋                        | 64.3M/179M [00:00<00:01, 98.0MB/s] 42%|███████████████▊                      | 74.2M/179M [00:00<00:01, 98.2MB/s] 47%|█████████████████▉                    | 84.2M/179M [00:00<00:00, 98.8MB/s] 53%|████████████████████                  | 94.3M/179M [00:01<00:00, 99.4MB/s] 58%|██████████████████████▊                | 104M/179M [00:01<00:00, 99.9MB/s] 64%|█████████████████████████▋              | 115M/179M [00:01<00:00, 100MB/s] 70%|███████████████████████████▉            | 125M/179M [00:01<00:00, 100MB/s] 75%|██████████████████████████████▏         | 135M/179M [00:01<00:00, 101MB/s] 81%|████████████████████████████████▍       | 145M/179M [00:01<00:00, 101MB/s] 87%|██████████████████████████████████▋     | 155M/179M [00:01<00:00, 100MB/s] 92%|████████████████████████████████████▉   | 165M/179M [00:01<00:00, 100MB/s] 98%|███████████████████████████████████████▏| 175M/179M [00:01<00:00, 100MB/s]  0%|                                               | 0.00/179M [00:00<?, ?B/s]100%|███████████████████████████████████████| 179M/179M [00:00<00:00, 1.06TB/s]
+to cut: 0
